@@ -124,6 +124,21 @@ third_party/       Bundled upstream source and notices
 
 Assets and checkpoints are installed separately. Keep credentials and generated runtime files outside the distributed source.
 
+<h2 id="citation">📝 Citation</h2>
+
+```bibtex
+@misc{xu2026tarsphere,
+  title = {{TARSphere}: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments},
+  author = {Xu, Yicheng and Xu, Zhikai and Chen, Ziyuan and Dong, Yuhang and Zhang, Tao and Xue, Zhucun and Liu, Yong and Zhang, Jiangning},
+  year = {2026},
+  eprint = {2610.30043},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  doi = {10.48550/arXiv.2610.30043},
+  url = {https://arxiv.org/abs/2610.30043}
+}
+```
+
 <h2 id="acknowledgments">🙏 Acknowledgments</h2>
 
 We thank the authors and maintainers of the works that support TARSphere:

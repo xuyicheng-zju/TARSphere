@@ -88,6 +88,10 @@ scripts/evaluate.sh --episodes /path/to/episodes
 
 评测包括 Success、Progress、路径效率、安全性和推理成本。本仓库提供源码和两类任务、六种条件的样例，自定义任务集通过 `--episodes` 接入。样例与协议见 [episodes](episodes/README.md) 和[评测文档](docs/EVALUATION.md)。
 
+<h2 id="citation">📝 引用</h2>
+
+如需引用 TARSphere，请参阅 [BibTeX](README.md#citation) 或 [CITATION.cff](CITATION.cff)。
+
 <h2 id="acknowledgments">🙏 致谢</h2>
 
 感谢以下工作的作者与维护者：
