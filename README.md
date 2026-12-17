@@ -7,6 +7,8 @@
 
 <h3>A <strong>Robot-Oriented</strong> Full-Stack Framework for <strong>Long-Horizon Embodied Agents</strong><br>in Evolving <strong>Physical and Social Environments</strong></h3>
 
+<p><img src="docs/assets/iclr-2027.svg" width="344" alt="Accepted at ICLR 2027"></p>
+
 <p>
 <strong><a href="https://github.com/xuyicheng-zju">Yicheng&nbsp;Xu</a></strong><sup>1</sup> &nbsp;·&nbsp; <strong><a href="https://github.com/ZhikaiXu24">Zhikai&nbsp;Xu</a></strong><sup>1</sup> &nbsp;·&nbsp; <strong><a href="https://openreview.net/profile?id=~Ziyuan_Chen9">Ziyuan&nbsp;Chen</a></strong><sup>2</sup> &nbsp;·&nbsp; <strong><a href="https://openreview.net/profile?id=~Yuhang_Dong4">Yuhang&nbsp;Dong</a></strong><sup>1</sup> &nbsp;·&nbsp; <strong><a href="https://openreview.net/profile?id=~Tao_Zhang100">Tao&nbsp;Zhang</a></strong><sup>1</sup> &nbsp;·&nbsp; <strong><a href="https://github.com/xzc-zju">Zhucun&nbsp;Xue</a></strong><sup>1</sup> &nbsp;·&nbsp; <strong><a href="https://openreview.net/profile?id=~Yong_Liu11">Yong&nbsp;Liu</a></strong><sup>1</sup> &nbsp;·&nbsp; <strong><a href="https://github.com/zhangzjn">Jiangning&nbsp;Zhang</a></strong><sup>1</sup>
 </p>
@@ -126,15 +128,14 @@ Assets and checkpoints are installed separately. Keep credentials and generated 
 
 <h2 id="citation">📝 Citation</h2>
 
+If you use TARSphere, please cite our ICLR 2027 paper.
+
 ```bibtex
-@misc{xu2026tarsphere,
+@inproceedings{xu2027tarsphere,
   title = {{TARSphere}: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments},
   author = {Xu, Yicheng and Xu, Zhikai and Chen, Ziyuan and Dong, Yuhang and Zhang, Tao and Xue, Zhucun and Liu, Yong and Zhang, Jiangning},
-  year = {2026},
-  eprint = {2610.30043},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.RO},
-  doi = {10.48550/arXiv.2610.30043},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
   url = {https://arxiv.org/abs/2610.30043}
 }
 ```

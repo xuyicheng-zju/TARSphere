@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use TARSphere, please cite the manuscript below."
+message: "If you use TARSphere, please cite our ICLR 2027 paper."
 title: "TARSphere: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments"
 type: software
 repository-code: "https://github.com/xuyicheng-zju/TARSphere"
@@ -31,11 +31,10 @@ authors:
     given-names: "Jiangning"
     affiliation: "Zhejiang University"
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "TARSphere: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments"
-  year: 2026
-  journal: arXiv
-  doi: 10.48550/arXiv.2610.30043
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
   url: https://arxiv.org/abs/2610.30043
   authors:
     - family-names: "Xu"
